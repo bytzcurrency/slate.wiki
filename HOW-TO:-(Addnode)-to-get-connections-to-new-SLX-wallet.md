@@ -21,7 +21,7 @@ rpcuser=
 rpcpassword=
 rpcallowip=127.0.0.1
 
-Get a good nodes IP address and copy to the addnode line, after the =
+Get a good nodes IP address and copy to the addnode line, after the = (There are working addnodes at the bottom of this article).
 Add your unique RPCPASSWORD AND RPCUSERNAME FOR WALLET SAFETY
 Add the staking line if your wallet is not running a masternode
 
