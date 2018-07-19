@@ -7,3 +7,4 @@ If you technical support queries, we can be reached on support@slate.io 24 hours
 * [Getting Started](https://github.com/slatecurrency/slate/wiki/Slate-Wallet-Wiki)
 * [Encrypt Wallet](https://github.com/slatecurrency/slate/wiki/Encrypt-Wallet)
 * [Wallet.dat Backup](https://github.com/slatecurrency/slate/wiki/HOW-TO:-Back-up-the-wallet.dat)
+* [Private Keys](https://github.com/slatecurrency/slate/wiki/HOW-TO:-Private-Keys)
