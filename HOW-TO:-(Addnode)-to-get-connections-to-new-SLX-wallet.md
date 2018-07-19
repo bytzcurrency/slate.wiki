@@ -34,10 +34,16 @@ Save the slate.conf file then restart the wallet. After some time you will start
 Once you are fully synced, go back into the Wallet Configuration File and remove the addnode lines as they are no longer required and tie up connections that may be needed by others.
 
 104.207.148.47:37415 
+
 159.69.45.171:37415 
+
 35.237.71.246:37415 
+
 45.32.222.136:37415 
+
 45.76.17.3:37415 
+
 8.6.193.240:37415 
+
 63.209.35.138:37415
 
