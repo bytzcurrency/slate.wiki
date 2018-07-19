@@ -6,8 +6,7 @@ When installing the Slate SLX wallet and nodes, after a time, if the blockchain 
 
 After installing the wallet and sometime later, perhaps 30 minutes without a connection or more, you will see the wallets states there is no blockchain source started at the bottom on sync progress bar.
 
-
-
+![No block source available](https://image.ibb.co/iCy0zJ/ssss.png)
 
 **Ok How do I do this?**
 
