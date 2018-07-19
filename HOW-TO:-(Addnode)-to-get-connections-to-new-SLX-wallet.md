@@ -28,7 +28,7 @@ Add the staking line if your wallet is not running a masternode
 
 Save the slate.conf file then restart the wallet. After some time you will start seeing connections to the network:
 
- 
+![SLX addnode](https://image.ibb.co/euwTKJ/Slate_SLX_Addnode.gif) 
 
 
 Once you are fully synced, go back into the Wallet Configuration File and remove the addnode lines as they are no longer required and tie up connections that may be needed by others.
