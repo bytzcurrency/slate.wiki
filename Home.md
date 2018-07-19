@@ -1,3 +1,7 @@
-Welcome to the Slate Wallet Wiki
+Welcome to the Slate coin (SLX) GitHub wiki.
+
+There are some basic guides to help you get up and started with the slate coin wallets and nodes.
+
+If you technical support queries, we can be reached on support@slate.io 24 hours a day
 
 * [Getting Started](https://github.com/slatecurrency/slate/wiki/Slate-Wallet-Wiki)
