@@ -1,15 +1,15 @@
-Addnodes
+**Addnodes**
 
 When installing the Slate SLX wallet and nodes, after a time, if the blockchain stops syncing, there may be a need to add some connection information into the wallet configuration to gain active connections from the network and then you will auto discover other peers, and they will in turn discover you. The information will be relayed across the SLX network and full connection will be made.
 
-How do I know if I need to do this?
+**How do I know if I need to do this?**
 
 After installing the wallet and sometime later, perhaps 30 minutes without a connection or more, you will see the wallets states there is no blockchain source started at the bottom on sync progress bar.
 
 
 
 
-Ok How do I do this?
+**Ok How do I do this?**
 
 Open the wallet configuration file from the Tools > Open Wallet Configuration file
 
@@ -30,8 +30,9 @@ Save the slate.conf file then restart the wallet. After some time you will start
 
 ![SLX addnode](https://image.ibb.co/euwTKJ/Slate_SLX_Addnode.gif) 
 
-
 Once you are fully synced, go back into the Wallet Configuration File and remove the addnode lines as they are no longer required and tie up connections that may be needed by others.
+
+**Working Addnodes**
 
 104.207.148.47:37415 
 
