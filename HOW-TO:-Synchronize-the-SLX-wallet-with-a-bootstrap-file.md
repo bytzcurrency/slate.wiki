@@ -10,7 +10,7 @@ It is very easy to apply the bootstrap and update your wallet, just follow the s
 
 - Windows: %APPDATA%\Wagerr\
 
-  Windows users can copy %APPDATA%\Wagerr into the search pane and press return
+  (Windows users can copy %APPDATA%\Wagerr into the search pane and press return)
 
 - Linux: ~/.wagerr/
 - Mac: ~/Library/Application\ Support/wagerr/
