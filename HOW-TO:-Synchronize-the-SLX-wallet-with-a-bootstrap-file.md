@@ -8,12 +8,12 @@ It is very easy to apply the bootstrap and update your wallet, just follow the s
 
 **Where is the data directory?**
 
-- Windows: %APPDATA%\Wagerr\
+- Windows: %APPDATA%\Slate\
 
-  (Windows users can copy %APPDATA%\Wagerr into the search pane and press return)
+  (Windows users can copy %APPDATA%\Slate into the search pane and press return)
 
-- Linux: ~/.wagerr/
-- Mac: ~/Library/Application\ Support/wagerr/
+- Linux: ~/.slate/
+- Mac: ~/Library/Application\ Support/slate/
 
 6. Copy the bootstrap.dat file into the data directory of the wallet / node
 7. Restart the wallet / node, it will then reindex the blockchain files.
