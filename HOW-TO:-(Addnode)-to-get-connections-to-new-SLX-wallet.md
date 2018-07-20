@@ -29,17 +29,17 @@ Once you are fully synced, go back into the Wallet Configuration File and remove
 
 **Working Addnodes**
 
-104.207.148.47
+addnode=104.207.148.47
 
-159.69.45.171
+addnode=159.69.45.171
 
-35.237.71.246
+addnode=35.237.71.246
 
-45.32.222.136
+addnode=45.32.222.136
 
-45.76.17.3
+addnode=45.76.17.3
 
-8.6.193.240
+addnode=8.6.193.240
 
 63.209.35.138
 
