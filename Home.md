@@ -4,7 +4,7 @@ There are some basic guides to help you get up and started with the slate coin w
 
 If you technical support queries, we can be reached on support@slate.io 24 hours a day
 
-* [Getting Started](https://github.com/slatecurrency/slate/wiki/Slate-Wallet-Wiki)
+* [Getting Started](https://github.com/slatecurrency/slate/wiki/First-Steps)
 * [Encrypt Wallet](https://github.com/slatecurrency/slate/wiki/Encrypt-Wallet)
 * [Wallet.dat Backup](https://github.com/slatecurrency/slate/wiki/HOW-TO:-Back-up-the-wallet.dat)
 * [Private Keys](https://github.com/slatecurrency/slate/wiki/HOW-TO:-Private-Keys)
