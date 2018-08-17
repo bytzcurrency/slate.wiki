@@ -1,6 +1,6 @@
 **Introduction**
 
-The SLATE currency transaction and payment system includes the privacy focused ![Zerocoin protocol](https://en.wikipedia.org/wiki/Zerocoin_protocol). This enables anonymous storage and spending of SLX coin by way of Zero-Knowledge Proofs and an on-network mixing pool.
+The SLATE currency transaction and payment system includes the privacy focused Zerocoin protocol (https://en.wikipedia.org/wiki/Zerocoin_protocol). This enables anonymous storage and spending of SLX coin by way of Zero-Knowledge Proofs and an on-network mixing pool.
 
 **How does it do this?**
 
