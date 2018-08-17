@@ -1,14 +1,15 @@
 **Introduction**
 
-The SLATE currency transaction and payment system includes the privacy focused Zerocoin Protocol. This enables anonymous storage and spending of SLX coin by way of Zero-Knowledge Proofs.
+The SLATE currency transaction and payment system includes the privacy focused ![Zerocoin protocol](https://en.wikipedia.org/wiki/Zerocoin_protocol). This enables anonymous storage and spending of SLX coin by way of Zero-Knowledge Proofs and an on-network mixing pool.
 
 **How does it do this?**
 
-Let's think of the SLATE network in layers: the first layer consists of basic, transparent pseudonymous transactions, and built on top of that is a more complex, privacy layer.
+Let's think of the SLATE network in layers — the first layer consists of basic, transparent pseudonymous transactions, and built on top of that is a more complex, privacy layer.
 
-Zerocoin thus offers anonymity by providing a separate (from the blockchain) integrated mixing service - zSLX can be converted from regular SLX and stored or sent anonymously with the same functions as normal.
+Zerocoin thus offers full anonymity by providing an integrated mixing service, separate from the blockchain: SLX can be converted to a secondary off-chain token known as zSLX, stored indefinitely, and spent anonymously to any SLATE address.
 
-You can see this from the 'Privacy' tab in the wallet. 
+You can see this from the 'Privacy' tab in the wallet.
+
 
 ![Zerocoin local and global network supply pool](https://i.gyazo.com/a06be8bd4904883361ad8dd944b782ea.png)
 
@@ -16,7 +17,7 @@ The visible layer of SLX can be transferred to the Private 'pool' by Minting Zer
 
 **IMPORTANT**
 
-*Any zSLX you own is stored within the wallet.dat file (with Version 1 of zSLX), you cannot dump or export the private keys as you would for a normal visible address held in your wallet - this makes it very important to have adequate backups of your wallet.dat file in case of data loss, if that happens and the wallet.dat is inaccessible, then your zSLX will be too.
+*Any zSLX you own is stored within the wallet.dat file, you cannot dump or export the private keys as you would for a normal visible address held in your wallet - this makes it very important to have adequate backups of your wallet.dat file in case of data loss, if that happens and the wallet.dat is inaccessible, then your zSLX will be lost.
 
 **With Version 2 of SLX Zerocoin the private keys can be backed up, more info on this process will be made available in time once V2 zSLX is released. 
 
@@ -31,7 +32,7 @@ On a newly installed wallet, a set amount of 10% of your total supply zSLX will 
 
 **Manual minting with the QT**
 
-From the QT GUI wallet, open the Privacy tab, enter the amount of SLX you would like to mint from your SLX balance - you can use coin control to select the inputs too. Once you are happy with amount and settings, click the 'Mint zerocoin' button, some computational activity will occur and then after this the zSLX will be made available after confirmations*
+From the QT GUI wallet, open the Privacy tab, enter the amount of SLX you would like to mint from your SLX balance - you can use coin control to select the inputs too. Once you are happy with amount and settings, click the 'Mint zerocoin' button. Some computational activity will occur and then after this the zSLX will mature after 21 confirmations.*
 
 
 ![Minting zSLX](https://i.gyazo.com/20edfc127d15c5892bf4ec81886825e8.png)
@@ -46,11 +47,11 @@ Then do:
 
 `./slate-cli mintzerocoin <desired amount>`
 
-Hit Return on the keyboard, some background computer operations will occur, then after completion the zSLX will be made available after confirmations on the blockchain*
+Hit Return on the keyboard, some background computer operations will occur, then after completion the zSLX will 21 confirmations before it can be spent on the blockchain*
 
 
 
-*With larger amounts, sometimes this may take some time whilst other successive mints are made on the network to keep up the global supply and demand chain.
+*With larger amounts, sometimes this may take some time to become spendable, as successive mints of the same denominations are required, to keep the zSLX supply pool sufficiently mixed.
 
 **Do I have to take part in the Zerocoin minting and network operations?**
 
@@ -65,8 +66,6 @@ enablezerocoin=0<br>
 zerocoinpercentage=0
 
 ..then restart the instance.
-
-**If you have Zerocoin unconfirmed in the local Zerocoin pool, you can turn off minting functions and send the zSLX when confirmed on the network later - sometimes the zSLX takes time to be made available, this is because other mints need to be made available in the Global Zerocoin pool to keep the supply topped up to be ready for the next zSLX conversions**
 
 **Spending Zerocoin**
 
