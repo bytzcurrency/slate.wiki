@@ -41,7 +41,7 @@ From the QT GUI wallet, open the Privacy tab, enter the amount of SLX you would 
 
 Unlock the wallet with:
 
-`./slate-cliwalletpassphraseYoupassphrase 600`
+`./slate-cli walletpassphraseYoupassphrase 600`
 
 Then do:
 
