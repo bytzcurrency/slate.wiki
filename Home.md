@@ -8,6 +8,6 @@ If you technical support queries, we can be reached on support@slate.io 24 hours
 * [Encrypt Wallet](https://github.com/slatecurrency/slate/wiki/Encrypt-Wallet)
 * [Generate Address](https://github.com/slatecurrency/slate/wiki/Generate-a-SLX-address)
 * [Wallet.dat Backup](https://github.com/slatecurrency/slate/wiki/HOW-TO:-Back-up-the-wallet.dat)
-* [Private Keys](https://github.com/slatecurrency/slate/wiki/HOW-TO:-Private-Keys)
+* [Private Keys](https://github.com/slatecurrency/slate/wiki/HOW-TO:-Backup-the-Private-Keys)
 * [Restore from Private Key](https://github.com/slatecurrency/slate/wiki/HOW-TO:-Restore-your-wallet-address-from-the-private-key)
 * [How to stake](https://github.com/slatecurrency/slate/wiki/HOW-TO:-Stake-with-SLX)
